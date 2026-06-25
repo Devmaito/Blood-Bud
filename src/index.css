@@ -29,3 +29,23 @@ body {
   background-position: center top;
   background-size: 104px 104px;
 }
+
+.partner-marquee {
+  animation: partner-marquee 24s linear infinite;
+}
+
+@keyframes partner-marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(calc(-100% / 3));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .partner-marquee {
+    animation: none;
+  }
+}

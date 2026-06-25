@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { Activity, ArrowRight,  } from 'lucide-react'
+import { Activity, ArrowRight } from 'lucide-react'
 
 export default function HeroSection() {
   return (
